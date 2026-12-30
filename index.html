@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Piegora Bistrô | Bento Gonçalves</title>
+<meta name="description" content="Piegora Bistrô, cordeiro e menu experiência em Bento Gonçalves. Quarta a sábado, à noite.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--c:#15110f;--c2:#1f1815;--u:#5b2a55;--ul:#c79bc0;--cr:#f4ece0;--co:#c98a5a;--co2:#8a4f26;--m:min(92vw,1120px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{background:var(--c);color:var(--cr);font:400 17px/1.6 Onest,system-ui,sans-serif;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Marcellus,serif;font-weight:400;line-height:1.1}
+.w{width:var(--m);margin-inline:auto}
+section{padding:72px 0}
+.k{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--co);font-weight:600;margin-bottom:14px}
+.cl .k,.ped .k{color:var(--co2)}
+h2{font-size:clamp(32px,7.5vw,56px);margin-bottom:20px}
+.btn{display:inline-block;background:var(--co);color:#1a0f08;padding:15px 26px;border-radius:2px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.o{background:none;color:var(--cr);border:1px solid #6b5a50}
+.pic{overflow:hidden;background:#222}
+.pic img{width:100%;height:100%;object-fit:cover}
+/* topo */
+nav{position:absolute;z-index:3;top:0;left:0;right:0;padding:18px 4vw;display:flex;justify-content:space-between;align-items:center;font-family:Marcellus,serif;font-size:20px}
+nav a.btn{padding:10px 18px;font-size:14px;font-family:Onest}
+.top{padding:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.top .pic{height:min(118vw,720px)}
+.top .pic img{object-position:50% 60%}
+.top .tx{padding:36px 4vw 56px;background:linear-gradient(var(--u),#2a1428)}
+.top h1{font-size:clamp(44px,12.5vw,92px);margin-bottom:18px}
+.top p{max-width:34em;margin-bottom:26px;color:#ecdbe8}
+.nota{display:flex;gap:18px;align-items:center;margin-top:26px;font-size:15px;color:#d9c3d5}
+.nota b{font:400 46px Marcellus,serif;color:var(--cr)}
+@media(min-width:860px){.top{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:100vh}.top .pic{height:auto;min-height:100vh}.top .tx{display:flex;flex-direction:column;justify-content:center;padding:90px 5vw}}
+/* vitrine */
+.vit{display:grid;gap:56px;grid-template-columns:minmax(0,1fr)}
+.it{display:grid;gap:18px;grid-template-columns:minmax(0,1fr);align-content:start}
+.it .pic{aspect-ratio:4/5}
+.it h3{font-size:30px}.it p{color:#cdbfb3}
+.it a{color:var(--co);font-weight:600;text-decoration:none;border-bottom:1px solid var(--co);justify-self:start;padding-bottom:2px}
+@media(min-width:860px){.vit{grid-template-columns:repeat(6,minmax(0,1fr));gap:48px 28px}.it{grid-column:span 2}.it:nth-child(4),.it:nth-child(5){grid-column:span 3}.it:nth-child(4) .pic,.it:nth-child(5) .pic{aspect-ratio:4/3}}
+/* frase */
+.fr{background:var(--u);text-align:center;padding:96px 0}
+.fr p{font:400 clamp(30px,7.4vw,58px)/1.15 Marcellus,serif;max-width:17em;margin:auto}
+/* noite */
+.cl{background:var(--cr);color:#241914}
+.cl h2{color:#241914}
+.oc{display:grid;gap:0;grid-template-columns:minmax(0,1fr);margin-top:36px;border-top:1px solid #c9b9a5}
+.oc div{padding:30px 0;border-bottom:1px solid #c9b9a5}
+.oc h3{font-size:27px;margin-bottom:8px;color:var(--u)}.oc p{color:#4a3d35}
+@media(min-width:860px){.oc{grid-template-columns:repeat(3,minmax(0,1fr));border-top:0}.oc div{padding:0 28px 0 0;border:0}}
+/* casa */
+.casa{display:grid;gap:34px;grid-template-columns:minmax(0,1fr);align-items:center}
+.casa .pic{aspect-ratio:4/5}
+.casa p{color:#cdbfb3;margin-bottom:14px}
+@media(min-width:860px){.casa{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal .pic{aspect-ratio:3/4}
+.gal .pic img{transform:scale(1.5)}
+.gal .l{grid-column:1/-1;aspect-ratio:16/10}.gal .l img{transform:none;object-position:50% 70%}
+@media(min-width:860px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .l{aspect-ratio:21/9}}
+/* depoimentos */
+.dep{background:var(--c2)}
+.dg{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+.dg blockquote{border-left:2px solid var(--co);padding:6px 0 6px 22px;font-size:18px}
+.dg cite{display:block;margin-top:12px;font-style:normal;color:var(--co);font-size:14px;letter-spacing:.06em}
+@media(min-width:860px){.dg{grid-template-columns:repeat(3,minmax(0,1fr));gap:38px}}
+/* pedido */
+.ped{background:var(--cr);color:#241914}
+.ped h2{color:#241914}
+form{max-width:640px}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin:22px 0}
+legend{font-family:Marcellus,serif;font-size:24px;margin-bottom:12px}
+fieldset label{display:block;padding:14px 16px;border:1px solid #bba993;border-radius:2px;cursor:pointer;background:#fbf6ee}
+fieldset label:has(input[type=checkbox]:checked){background:var(--u);color:var(--cr);border-color:var(--u)}
+fieldset label:has(:focus-visible){outline:3px solid var(--co2);outline-offset:2px}
+fieldset input{margin-right:10px;accent-color:var(--co)}
+form>label{display:block;margin-bottom:8px;font-weight:500}
+form input[type=text]{width:100%;padding:14px;border:1px solid #bba993;border-radius:2px;font:inherit;background:#fbf6ee}
+[data-msg]{margin:20px 0;padding:16px;background:#e9dccb;border-radius:2px;font-size:15px;color:#3b2c24}
+.ped .btn{background:var(--u);color:var(--cr)}
+/* duvidas */
+details{border-bottom:1px solid #43372f;padding:20px 0}
+summary{cursor:pointer;font:400 22px Marcellus,serif;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--co)}details[open] summary::after{content:"\2212"}
+details p{margin-top:12px;color:#cdbfb3;max-width:40em}
+/* horario */
+.hr{background:var(--u)}
+.hg{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+.hr dl{display:grid;grid-template-columns:auto 1fr;gap:10px 22px}
+.hr dt{color:#e6cfe1}.hr dd{font-weight:600}
+.hr p{margin-bottom:8px}
+@media(min-width:860px){.hg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{padding:34px 0 120px;text-align:center;font-size:14px;color:#8d7f74;background:var(--c)}
+.fix{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fix.on{transform:none}.fix .btn{display:block;box-shadow:0 6px 24px #0008}
+@media(min-width:860px){.fix{display:none}footer{padding-bottom:34px}}
+</style></head><body>
+<nav><span>Piegora</span><a class="btn" data-btn data-botao-topo href="https://wa.me/5554996799064?text=Oi%2C%20Piegora!%20Vim%20pelo%20site." target="_blank" rel="noopener">Falar no WhatsApp</a></nav>
+
+<header class="top">
+ <div class="pic"><img src="img/f1.jpg" alt="Sorbet de uva com crocante e merengue" width="1200" height="1600"></div>
+ <div class="tx">
+  <p class="k" data-abre="0">Bistrô em Bento Gonçalves</p>
+  <h1 data-abre="1">Piegora Bistrô</h1>
+  <p data-abre="2">Cordeiro, massas e um menu experiência para a noite render. Quarta a sábado, a partir das 19h.</p>
+  <div data-abre="3" data-cta-topo><a class="btn" data-btn href="#pedido">Quero uma mesa</a> <a class="btn o" data-btn href="#vitrine">Ver os pratos</a></div>
+  <div class="nota" data-abre="4"><b>4,8</b><span>nota no Google, com 166 avaliações</span></div>
+ </div>
+</header>
+
+<section id="vitrine"><div class="w">
+ <p class="k">Da cozinha</p><h2>Cinco pratos para começar a conversa</h2>
+ <div class="vit">
+  <article class="it" data-entra="foto"><div class="pic"><img src="img/f1.jpg" alt="Sorbet de uva" loading="lazy" width="1200" height="1600" style="object-position:50% 70%"></div><h3>Sorbet de uva</h3><p>A sobremesa que fez cliente mudar de ideia: uma avaliação chama de o melhor sorbet que já comeu.</p><a href="https://wa.me/5554996799064?text=Oi%2C%20Piegora!%20Quero%20saber%20sobre%20a%20mesa%20e%20o%20sorbet%20de%20uva." target="_blank" rel="noopener">Perguntar sobre ele</a></article>
+  <article class="it" data-entra="foto"><div class="pic"><img src="img/f2.jpg" alt="Sorrentino com nozes" loading="lazy" width="1200" height="1600" style="object-position:50% 60%"></div><h3>Sorrentino com nozes</h3><p>Massa recheada de pecorino, com nozes e manjericão. Um dos pratos do menu experiência.</p><a href="https://wa.me/5554996799064?text=Oi%2C%20Piegora!%20Quero%20saber%20sobre%20o%20sorrentino." target="_blank" rel="noopener">Perguntar sobre ele</a></article>
+  <article class="it" data-entra="foto"><div class="pic"><img src="img/f3.jpg" alt="Cordeiro" loading="lazy" width="1200" height="1600" style="object-position:40% 70%"></div><h3>Cordeiro</h3><p>A especialidade da casa. Tem até quem não gostava e saiu convertido.</p><a href="https://wa.me/5554996799064?text=Oi%2C%20Piegora!%20Quero%20saber%20sobre%20os%20pratos%20de%20cordeiro." target="_blank" rel="noopener">Perguntar sobre ele</a></article>
+  <article class="it" data-entra="foto"><div class="pic"><img src="img/f4.jpg" alt="Folhado" loading="lazy" width="1200" height="1600" style="object-position:50% 62%"></div><h3>Folhado</h3><p>Para quem quer provar vários pratos numa noite só, o menu experiência reúne entradas, massa, carne e sobremesa.</p><a href="https://wa.me/5554996799064?text=Oi%2C%20Piegora!%20Quero%20saber%20sobre%20o%20menu%20experi%C3%AAncia." target="_blank" rel="noopener">Perguntar sobre o menu</a></article>
+  <article class="it" data-entra="foto"><div class="pic"><img src="img/f5.jpg" alt="Creme quente" loading="lazy" width="1200" height="1600" style="object-position:50% 45%"></div><h3>Cremes e entradas quentes</h3><p>Para abrir a noite sem pressa, antes do prato principal. Dá para pedir meia porção e provar mais.</p><a href="https://wa.me/5554996799064?text=Oi%2C%20Piegora!%20Quero%20saber%20sobre%20meia%20por%C3%A7%C3%A3o." target="_blank" rel="noopener">Perguntar sobre meia porção</a></article>
+ </div>
+</div></section>
+
+<section class="fr"><div class="w"><p data-palavras>Se você gosta de cordeiro, não perca. Se não gosta, venha e aprenda a gostar.</p></div></section>
+
+<section class="cl"><div class="w">
+ <p class="k">Para quem vai</p><h2>Uma noite que merece mais de um prato</h2>
+ <div class="oc">
+  <div><h3>Jantar a dois</h3><p>Mesa tranquila, atendimento atencioso e tempo para conversar entre um prato e outro.</p></div>
+  <div><h3>Turista em Bento</h3><p>Tem hóspede que achou o lugar pelo Google, a poucos passos de onde estava, e voltou contando.</p></div>
+  <div><h3>Quem quer provar de tudo</h3><p>O menu experiência leva a mesa por vários pratos, e a meia porção ajuda a escolher.</p></div>
+ </div>
+</div></section>
+
+<section><div class="w casa">
+ <div data-entra="foto"><div class="pic"><img src="img/f0.jpg" alt="Salão do Piegora Bistrô" loading="lazy" width="1200" height="1600"></div></div>
+ <div data-entra="sobe"><p class="k">A casa</p><h2>Mesas de madeira, tijolo à vista e cozinha aberta</h2>
+ <p>O Piegora fica na Rua Ângelo Luchese, 179, no bairro Barracão, em Bento Gonçalves.</p>
+ <p>Abre de quarta a sábado, das 19h às 22h. Antes de ir, chame no WhatsApp e garanta a sua mesa.</p>
+ <a class="btn" data-btn href="#pedido">Montar minha mesa</a></div>
+</div></section>
+
+<section style="padding-top:0"><div class="w">
+ <p class="k">Mais de perto</p><h2>Detalhes do prato</h2>
+ <div class="gal">
+  <div class="pic"><img src="img/f2.jpg" alt="" loading="lazy" width="1200" height="1600" style="object-position:62% 40%"></div>
+  <div class="pic"><img src="img/f3.jpg" alt="" loading="lazy" width="1200" height="1600" style="object-position:30% 78%"></div>
+  <div class="pic"><img src="img/f4.jpg" alt="" loading="lazy" width="1200" height="1600" style="object-position:30% 55%"></div>
+  <div class="pic"><img src="img/f5.jpg" alt="" loading="lazy" width="1200" height="1600" style="object-position:50% 40%"></div>
+  <div class="pic l"><img src="img/f0.jpg" alt="" loading="lazy" width="1200" height="1600"></div>
+ </div>
+</div></section>
+
+<section class="dep"><div class="w">
+ <p class="k">No Google</p><h2>Quem deu 5 estrelas</h2>
+ <div class="dg">
+  <blockquote>Experiência surpreendente. Fomos ao local porque era perto de onde estávamos hospedados. Encontrei aqui no Google e fomos. Pegamos o menu experiência, com vários pratos. Tudo delicioso! Atendimento ótimo, local tranquilo, bonito. A comida surpreendeu positivamente a cada prato servido. Para quem gosta de carne de cordeiro, é o lugar certo.<cite>Leticia G., no Google</cite></blockquote>
+  <blockquote>Não sou fã de cordeiro e fui sem saber que essa era a especialidade da casa. Me surpreendi. Tudo perfeitamente preparado, atendimento rápido, atencioso. Uma ótima experiência. A sobremesa ganhou meu coração, nunca imaginei que um sorbet de uva pudesse ser tão saboroso.<cite>Fernanda S., no Google</cite></blockquote>
+  <blockquote>Excelente experiência no menu degustação.<br>Atendimento excepcional, e a comida estava ótima.<br>Super recomendado.<cite>Be S., no Google</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="ped" id="pedido"><div class="w">
+ <p class="k">Sua mesa</p><h2>Monte a sua noite</h2>
+ <form data-pedido="5554996799064" data-oi="Oi, Piegora! Vim pelo site e quero" data-verbo="saber sobre" data-vazio="saber sobre uma mesa" data-fim="Quais dias e horários têm mesa?">
+  <fieldset><legend>O que te interessa?</legend>
+   <label><input type="checkbox" value="o menu experiência" checked>Menu experiência</label>
+   <label><input type="checkbox" value="os pratos de cordeiro">Pratos de cordeiro</label>
+   <label><input type="checkbox" value="meia porção">Meia porção</label>
+   <label><input type="checkbox" value="a sobremesa de sorbet de uva">Sorbet de uva</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Dia, horário, quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Piegora! Vim pelo site e quero saber sobre uma mesa.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5554996799064" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section><div class="w">
+ <p class="k">Dúvidas</p><h2>Antes de ir</h2>
+ <details><summary>Quando abre?</summary><p>De quarta a sábado, das 19h às 22h. Segunda, terça e domingo fechado.</p></details>
+ <details><summary>Onde fica?</summary><p>Rua Ângelo Luchese, 179, Barracão, Bento Gonçalves, RS.</p></details>
+ <details><summary>Dá para pedir meia porção?</summary><p>Sim, a casa trabalha com meia porção, e isso ajuda a provar mais pratos.</p></details>
+ <details><summary>O que é o menu experiência?</summary><p>Um menu com vários pratos em sequência, bem procurado por quem quer conhecer a casa. Pergunte no WhatsApp o que está no menu da noite.</p></details>
+ <details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp: os valores a gente passa na conversa.</p></details>
+ <details><summary>Preciso reservar?</summary><p>Chame no WhatsApp antes de ir para saber da mesa.</p></details>
+</div></section>
+
+<section class="hr"><div class="w hg">
+ <div><p class="k" style="color:#e7b98f">Horário</p><h2>Quarta a sábado, à noite</h2>
+ <dl><dt>Segunda</dt><dd>Fechado</dd><dt>Terça</dt><dd>Fechado</dd><dt>Quarta</dt><dd>19h às 22h</dd><dt>Quinta</dt><dd>19h às 22h</dd><dt>Sexta</dt><dd>19h às 22h</dd><dt>Sábado</dt><dd>19h às 22h</dd><dt>Domingo</dt><dd>Fechado</dd></dl></div>
+ <div><p class="k" style="color:#e7b98f">Endereço</p><h2>Barracão, Bento Gonçalves</h2>
+ <p>R. Ângelo Luchese, 179, Barracão, Bento Gonçalves, RS, 95703-600</p><p>WhatsApp (54) 99679-9064</p><p style="margin-top:22px"><a class="btn" data-btn href="https://wa.me/5554996799064?text=Oi%2C%20Piegora!%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a></p></div>
+</div></section>
+<footer>Piegora Bistrô · Bento Gonçalves, RS</footer>
+<div class="fix" id="fix"><a class="btn" data-btn href="#pedido">Quero uma mesa</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fix').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
